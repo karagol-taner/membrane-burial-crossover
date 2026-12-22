@@ -1,0 +1,5 @@
+stratum,n,rho,p
+"membrane, lipid-facing",212983,0.4408433719768762,0.0
+"membrane, buried in bundle",541960,0.2491948491075044,0.0
+"control, water-facing",132221,-0.0627854582560733,1.379813449849943e-115
+"control, buried in core",67146,0.25116849323197593,0.0

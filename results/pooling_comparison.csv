@@ -1,0 +1,5 @@
+arm_A,arm_B,classes_A_lower,classes,median_paired_diff,clustered_p
+all positions of the 504 (as published),control,345,380,-0.0766,6e-05
+in-helix positions only,control,114,380,0.0752,0.00626
+out-of-helix positions of the 504,control,376,380,-0.1317,2e-05
+in-helix,"out-of-helix, same proteins",35,380,0.2772,0.0001

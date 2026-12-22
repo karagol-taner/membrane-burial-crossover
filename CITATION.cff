@@ -1,0 +1,43 @@
+cff-version: 1.2.0
+message: "If you use this data or code, please cite the article and this repository."
+title: "Substitution tolerance in membrane proteins reverses sign with burial, and the lipid-facing constraint is graded by bilayer depth"
+authors:
+  - family-names: "Karagöl"
+    given-names: "Taner"
+    orcid: "https://orcid.org/0009-0005-1011-7661"
+  - family-names: "Karagöl"
+    given-names: "Alper"
+    orcid: "https://orcid.org/0009-0001-7864-0732"
+year: 2026
+license: MIT
+repository-code: "https://github.com/karagol-taner/membrane-burial-crossover"
+references:
+  - type: article
+    title: "Co-evolution of alpha-helical transmembrane protein residues: large-scale variant profiling and complete substitution landscapes"
+    authors:
+      - family-names: "Karagöl"
+        given-names: "Taner"
+      - family-names: "Karagöl"
+        given-names: "Alper"
+      - family-names: "Zhang"
+        given-names: "Shuguang"
+    journal: "Journal of Molecular Evolution"
+    volume: 93
+    issue: 5
+    start: 581
+    end: 599
+    year: 2025
+    doi: "10.1007/s00239-025-10262-8"
+  - type: article
+    title: "Dynamics-aware evolutionary profiling uncouples structural rigidity from functional motion to enable enhanced variant interpretation"
+    authors:
+      - family-names: "Karagöl"
+        given-names: "Taner"
+      - family-names: "Karagöl"
+        given-names: "Alper"
+    journal: "Functional & Integrative Genomics"
+    volume: 26
+    issue: 1
+    start: 228
+    year: 2026
+    doi: "10.1007/s10142-026-02013-9"
